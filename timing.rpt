@@ -1,0 +1,677 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Fri Oct 31 17:22:42 2025
+| Host         : DESKTOP-M4RITU5 running 64-bit major release  (build 9200)
+| Command      : report_timing -nworst 10 -file ./timing.rpt
+| Design       : ALU
+| Device       : 7a100t-csg324
+| Speed File   : -3  PRODUCTION 1.23 2018-06-13
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             6.232ns  (required time - arrival time)
+  Source:                 B_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.629ns  (logic 1.572ns (43.318%)  route 2.057ns (56.682%))
+  Logic Levels:           6  (CARRY4=1 LUT1=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  B_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 f  B_reg_reg[0]/Q
+                         net (fo=4, unplaced)         0.232     2.643    B_reg_reg_n_0_[0]
+                         LUT1 (Prop_lut1_I0_O)        0.199     2.842 r  A_reg[3]_i_13/O
+                         net (fo=1, unplaced)         0.222     3.064    not[0]
+                         CARRY4 (Prop_carry4_CYINIT_O[3])
+                                                      0.503     3.567 f  A_reg_reg[3]_i_6/O[3]
+                         net (fo=1, unplaced)         0.305     3.872    data1[3]
+                         LUT5 (Prop_lut5_I3_O)        0.222     4.094 f  A_reg[3]_i_2/O
+                         net (fo=1, unplaced)         0.285     4.379    A_reg[3]_i_2_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.097     4.476 f  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.188    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.285 r  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.586    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.683 r  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.683    Z_reg0
+                         FDCE                                         r  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.683    
+  -------------------------------------------------------------------
+                         slack                                  6.232    
+
+Slack (MET) :             6.232ns  (required time - arrival time)
+  Source:                 B_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.629ns  (logic 1.572ns (43.318%)  route 2.057ns (56.682%))
+  Logic Levels:           6  (CARRY4=1 LUT1=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  B_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 r  B_reg_reg[0]/Q
+                         net (fo=4, unplaced)         0.232     2.643    B_reg_reg_n_0_[0]
+                         LUT1 (Prop_lut1_I0_O)        0.199     2.842 f  A_reg[3]_i_13/O
+                         net (fo=1, unplaced)         0.222     3.064    not[0]
+                         CARRY4 (Prop_carry4_CYINIT_O[3])
+                                                      0.503     3.567 f  A_reg_reg[3]_i_6/O[3]
+                         net (fo=1, unplaced)         0.305     3.872    data1[3]
+                         LUT5 (Prop_lut5_I3_O)        0.222     4.094 f  A_reg[3]_i_2/O
+                         net (fo=1, unplaced)         0.285     4.379    A_reg[3]_i_2_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.097     4.476 f  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.188    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.285 r  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.586    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.683 r  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.683    Z_reg0
+                         FDCE                                         r  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.683    
+  -------------------------------------------------------------------
+                         slack                                  6.232    
+
+Slack (MET) :             6.232ns  (required time - arrival time)
+  Source:                 B_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.629ns  (logic 1.572ns (43.318%)  route 2.057ns (56.682%))
+  Logic Levels:           6  (CARRY4=1 LUT1=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  B_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 f  B_reg_reg[0]/Q
+                         net (fo=4, unplaced)         0.232     2.643    B_reg_reg_n_0_[0]
+                         LUT1 (Prop_lut1_I0_O)        0.199     2.842 r  A_reg[3]_i_13/O
+                         net (fo=1, unplaced)         0.222     3.064    not[0]
+                         CARRY4 (Prop_carry4_CYINIT_O[3])
+                                                      0.503     3.567 r  A_reg_reg[3]_i_6/O[3]
+                         net (fo=1, unplaced)         0.305     3.872    data1[3]
+                         LUT5 (Prop_lut5_I3_O)        0.222     4.094 r  A_reg[3]_i_2/O
+                         net (fo=1, unplaced)         0.285     4.379    A_reg[3]_i_2_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.097     4.476 r  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.188    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.285 f  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.586    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.683 f  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.683    Z_reg0
+                         FDCE                                         f  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.683    
+  -------------------------------------------------------------------
+                         slack                                  6.232    
+
+Slack (MET) :             6.232ns  (required time - arrival time)
+  Source:                 B_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.629ns  (logic 1.572ns (43.318%)  route 2.057ns (56.682%))
+  Logic Levels:           6  (CARRY4=1 LUT1=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  B_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 r  B_reg_reg[0]/Q
+                         net (fo=4, unplaced)         0.232     2.643    B_reg_reg_n_0_[0]
+                         LUT1 (Prop_lut1_I0_O)        0.199     2.842 f  A_reg[3]_i_13/O
+                         net (fo=1, unplaced)         0.222     3.064    not[0]
+                         CARRY4 (Prop_carry4_CYINIT_O[3])
+                                                      0.503     3.567 r  A_reg_reg[3]_i_6/O[3]
+                         net (fo=1, unplaced)         0.305     3.872    data1[3]
+                         LUT5 (Prop_lut5_I3_O)        0.222     4.094 r  A_reg[3]_i_2/O
+                         net (fo=1, unplaced)         0.285     4.379    A_reg[3]_i_2_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.097     4.476 r  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.188    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.285 f  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.586    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.683 f  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.683    Z_reg0
+                         FDCE                                         f  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.683    
+  -------------------------------------------------------------------
+                         slack                                  6.232    
+
+Slack (MET) :             6.355ns  (required time - arrival time)
+  Source:                 A_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.506ns  (logic 1.523ns (43.440%)  route 1.983ns (56.560%))
+  Logic Levels:           6  (CARRY4=1 LUT2=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  A_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 r  A_reg_reg[0]/Q
+                         net (fo=18, unplaced)        0.364     2.775    DOUT_OBUF[0]
+                         LUT2 (Prop_lut2_I0_O)        0.199     2.974 r  A_reg[3]_i_21/O
+                         net (fo=1, unplaced)         0.000     2.974    A_reg[3]_i_21_n_0
+                         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.454     3.428 f  A_reg_reg[3]_i_8/O[3]
+                         net (fo=1, unplaced)         0.305     3.733    data4[3]
+                         LUT5 (Prop_lut5_I0_O)        0.222     3.955 f  A_reg[3]_i_3/O
+                         net (fo=1, unplaced)         0.301     4.256    A_reg[3]_i_3_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     4.353 f  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.065    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.162 r  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.463    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.560 r  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.560    Z_reg0
+                         FDCE                                         r  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.560    
+  -------------------------------------------------------------------
+                         slack                                  6.355    
+
+Slack (MET) :             6.355ns  (required time - arrival time)
+  Source:                 A_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.506ns  (logic 1.523ns (43.440%)  route 1.983ns (56.560%))
+  Logic Levels:           6  (CARRY4=1 LUT2=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  A_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 f  A_reg_reg[0]/Q
+                         net (fo=18, unplaced)        0.364     2.775    DOUT_OBUF[0]
+                         LUT2 (Prop_lut2_I0_O)        0.199     2.974 r  A_reg[3]_i_21/O
+                         net (fo=1, unplaced)         0.000     2.974    A_reg[3]_i_21_n_0
+                         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.454     3.428 f  A_reg_reg[3]_i_8/O[3]
+                         net (fo=1, unplaced)         0.305     3.733    data4[3]
+                         LUT5 (Prop_lut5_I0_O)        0.222     3.955 f  A_reg[3]_i_3/O
+                         net (fo=1, unplaced)         0.301     4.256    A_reg[3]_i_3_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     4.353 f  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.065    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.162 r  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.463    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.560 r  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.560    Z_reg0
+                         FDCE                                         r  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.560    
+  -------------------------------------------------------------------
+                         slack                                  6.355    
+
+Slack (MET) :             6.355ns  (required time - arrival time)
+  Source:                 A_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.506ns  (logic 1.523ns (43.440%)  route 1.983ns (56.560%))
+  Logic Levels:           6  (CARRY4=1 LUT2=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  A_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 r  A_reg_reg[0]/Q
+                         net (fo=18, unplaced)        0.364     2.775    DOUT_OBUF[0]
+                         LUT2 (Prop_lut2_I0_O)        0.199     2.974 f  A_reg[3]_i_21/O
+                         net (fo=1, unplaced)         0.000     2.974    A_reg[3]_i_21_n_0
+                         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.454     3.428 f  A_reg_reg[3]_i_8/O[3]
+                         net (fo=1, unplaced)         0.305     3.733    data4[3]
+                         LUT5 (Prop_lut5_I0_O)        0.222     3.955 f  A_reg[3]_i_3/O
+                         net (fo=1, unplaced)         0.301     4.256    A_reg[3]_i_3_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     4.353 f  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.065    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.162 r  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.463    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.560 r  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.560    Z_reg0
+                         FDCE                                         r  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.560    
+  -------------------------------------------------------------------
+                         slack                                  6.355    
+
+Slack (MET) :             6.355ns  (required time - arrival time)
+  Source:                 A_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.506ns  (logic 1.523ns (43.440%)  route 1.983ns (56.560%))
+  Logic Levels:           6  (CARRY4=1 LUT2=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  A_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 f  A_reg_reg[0]/Q
+                         net (fo=18, unplaced)        0.364     2.775    DOUT_OBUF[0]
+                         LUT2 (Prop_lut2_I0_O)        0.199     2.974 f  A_reg[3]_i_21/O
+                         net (fo=1, unplaced)         0.000     2.974    A_reg[3]_i_21_n_0
+                         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.454     3.428 f  A_reg_reg[3]_i_8/O[3]
+                         net (fo=1, unplaced)         0.305     3.733    data4[3]
+                         LUT5 (Prop_lut5_I0_O)        0.222     3.955 f  A_reg[3]_i_3/O
+                         net (fo=1, unplaced)         0.301     4.256    A_reg[3]_i_3_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     4.353 f  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.065    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.162 r  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.463    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.560 r  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.560    Z_reg0
+                         FDCE                                         r  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.560    
+  -------------------------------------------------------------------
+                         slack                                  6.355    
+
+Slack (MET) :             6.355ns  (required time - arrival time)
+  Source:                 A_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.506ns  (logic 1.523ns (43.440%)  route 1.983ns (56.560%))
+  Logic Levels:           6  (CARRY4=1 LUT2=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  A_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 r  A_reg_reg[0]/Q
+                         net (fo=18, unplaced)        0.364     2.775    DOUT_OBUF[0]
+                         LUT2 (Prop_lut2_I0_O)        0.199     2.974 r  A_reg[3]_i_21/O
+                         net (fo=1, unplaced)         0.000     2.974    A_reg[3]_i_21_n_0
+                         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.454     3.428 r  A_reg_reg[3]_i_8/O[3]
+                         net (fo=1, unplaced)         0.305     3.733    data4[3]
+                         LUT5 (Prop_lut5_I0_O)        0.222     3.955 r  A_reg[3]_i_3/O
+                         net (fo=1, unplaced)         0.301     4.256    A_reg[3]_i_3_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     4.353 r  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.065    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.162 f  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.463    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.560 f  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.560    Z_reg0
+                         FDCE                                         f  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.560    
+  -------------------------------------------------------------------
+                         slack                                  6.355    
+
+Slack (MET) :             6.355ns  (required time - arrival time)
+  Source:                 A_reg_reg[0]/C
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            Z_reg_reg/D
+                            (rising edge-triggered cell FDCE clocked by CLOCK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             CLOCK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (CLOCK rise@10.000ns - CLOCK rise@0.000ns)
+  Data Path Delay:        3.506ns  (logic 1.523ns (43.440%)  route 1.983ns (56.560%))
+  Logic Levels:           6  (CARRY4=1 LUT2=1 LUT5=3 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.745ns = ( 11.745 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.054ns
+    Clock Pessimism Removal (CPR):    0.164ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock CLOCK rise edge)      0.000     0.000 r  
+                                                      0.000     0.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000     0.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.820     0.820 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.573     1.394    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.076     1.470 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.584     2.054    CLOCK_IBUF_BUFG
+                         FDCE                                         r  A_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.357     2.411 f  A_reg_reg[0]/Q
+                         net (fo=18, unplaced)        0.364     2.775    DOUT_OBUF[0]
+                         LUT2 (Prop_lut2_I0_O)        0.199     2.974 r  A_reg[3]_i_21/O
+                         net (fo=1, unplaced)         0.000     2.974    A_reg[3]_i_21_n_0
+                         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.454     3.428 r  A_reg_reg[3]_i_8/O[3]
+                         net (fo=1, unplaced)         0.305     3.733    data4[3]
+                         LUT5 (Prop_lut5_I0_O)        0.222     3.955 r  A_reg[3]_i_3/O
+                         net (fo=1, unplaced)         0.301     4.256    A_reg[3]_i_3_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     4.353 r  A_reg[3]_i_1/O
+                         net (fo=2, unplaced)         0.712     5.065    op_result[3]
+                         LUT6 (Prop_lut6_I1_O)        0.097     5.162 f  Z_reg_i_4/O
+                         net (fo=1, unplaced)         0.301     5.463    Z_reg_i_4_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.097     5.560 f  Z_reg_i_2/O
+                         net (fo=1, unplaced)         0.000     5.560    Z_reg0
+                         FDCE                                         f  Z_reg_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock CLOCK rise edge)     10.000    10.000 r  
+                                                      0.000    10.000 r  CLOCK (IN)
+                         net (fo=0)                   0.000    10.000    CLOCK
+                         IBUF (Prop_ibuf_I_O)         0.689    10.689 r  CLOCK_IBUF_inst/O
+                         net (fo=1, unplaced)         0.544    11.234    CLOCK_IBUF
+                         BUFG (Prop_bufg_I_O)         0.072    11.306 r  CLOCK_IBUF_BUFG_inst/O
+                         net (fo=20, unplaced)        0.439    11.745    CLOCK_IBUF_BUFG
+                         FDCE                                         r  Z_reg_reg/C
+                         clock pessimism              0.164    11.909    
+                         clock uncertainty           -0.035    11.873    
+                         FDCE (Setup_fdce_C_D)        0.041    11.914    Z_reg_reg
+  -------------------------------------------------------------------
+                         required time                         11.914    
+                         arrival time                          -5.560    
+  -------------------------------------------------------------------
+                         slack                                  6.355    
+
+
+
+

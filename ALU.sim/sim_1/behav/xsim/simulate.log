@@ -1,0 +1,115 @@
+Time resolution is 1 ps
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 195 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 215 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 235 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 245 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 285 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 305 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 315 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 325 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 345 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 385 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 405 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 415 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 425 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 485 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 505 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 515 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 535 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 555 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 575 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 585 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect C flag state
+Time: 585 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 625 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect C flag state
+Time: 625 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 635 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect C flag state
+Time: 635 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 645 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 655 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 665 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 675 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 685 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect C flag state
+Time: 685 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 695 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 705 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 725 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 735 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 825 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect C flag state
+Time: 825 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect accumulator value
+Time: 865 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect N flag state
+Time: 865 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 865 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect accumulator value
+Time: 875 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect N flag state
+Time: 875 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 875 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect accumulator value
+Time: 885 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect N flag state
+Time: 885 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 885 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect C flag state
+Time: 885 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect accumulator value
+Time: 895 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 895 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect accumulator value
+Time: 905 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 905 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect accumulator value
+Time: 925 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 925 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 935 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 945 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 965 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
+Error: ASSERTION FAILED: Incorrect V flag state
+Time: 995 ns  Iteration: 1  Process: /tb_ALU/CHECKER_PROCESS  File: D:/ALUVHDL/tb_ALU.vhdl
